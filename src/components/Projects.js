@@ -4,46 +4,34 @@ import React from 'react';
 // I've added placeholder GitHub links. You should replace these with your actual repository links.
 const projectsData = [
   {
-    title: 'Simple Interest Calculator',
-    link: 'https://simpleinter.niat.tech/',
-    sourceCodeLink: '#', // TODO: Replace with your actual source code link
-    description: null
-  },
-  {
-    title: 'Hotel Site',
-    link: 'https://hotelproject07.niat.tech/',
-    sourceCodeLink: '#', // TODO: Replace with your actual source code link
-    description: 'Hotel Site built using HTML and CSS.'
-  },
-  {
-    title: 'Button Maker',
-    link: 'https://custombutmaker.niat.tech/',
-    sourceCodeLink: '#', // TODO: Replace with your actual source code link
-    description: null
-  },
-  {
-    title: 'joke generator',
-    link: 'https://joke-generator-pied.vercel.app/',
-    sourceCodeLink: 'https://github.com/vinayzxcvb/joke-generator.git', // TODO: Replace with your actual source code link
-    description: null
+    title: "FoodyBuddy",
+    link: "https://foodbuddy-t388.onrender.com/",
+    sourceCodeLink: "https://github.com/sivavinay07/FoodBuddy.git",
+    description: "A MERN stack food discovery application for browsing and managing food-related content.",
   },
   {
     title: "Mint-clone",
     link: "#",
     sourceCodeLink: "https://github.com/sivavinay07/mint-clone.git",
-    description: null,
+    description: "A responsive clone of the Mint finance platform, recreating its interface and layout.",
+  },
+  {
+    title: "Employee Management System",
+    link: "https://employee-management-system-frontend-72c2.onrender.com",
+    sourceCodeLink: "https://github.com/sivavinay07/Employee-Management-System.git",
+    description: "A web application for managing employee records.",
+  },
+  {
+    title: 'Hotel Site',
+    link: 'https://hotelproject07.niat.tech/',
+    sourceCodeLink: 'https://github.com/sivavinay07/Royal-Hotel.git',
+    description: "A hotel website built with HTML and CSS, featuring room and hospitality information."
   },
   {
     title: "Trip-advisor-clone",
     link: "#",
     sourceCodeLink: "https://github.com/sivavinay07/TripAdvisor-clone.git",
-    description: null,
-  },
-  {
-    title: "Foody",
-    link: "https://foodbuddy-t388.onrender.com/",
-    sourceCodeLink: "https://github.com/sivavinay07/FoodBuddy.git",
-    description: 'built using MERN',
+    description: "A travel discovery and booking interface inspired by TripAdvisor, featuring destination and hotel listings.",
   },
   
 ];
